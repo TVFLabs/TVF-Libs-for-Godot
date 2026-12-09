@@ -1,0 +1,155 @@
+[gd_scene format=3 uid="uid://c56ljaoowgj75"]
+
+[ext_resource type="Script" uid="uid://dgjubwry5crxp" path="res://addons/tvf_libs/scenes/quick_setup_dock.gd" id="1_hyoew"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_g4v7s"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_5hjcc"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_rncsr"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_hgblj"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_0qyoq"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_rcbxr"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_th2jv"]
+
+[node name="Quick Setup" type="VBoxContainer" unique_id=2129283610]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_hyoew")
+
+[node name="HSeparator1" type="HSeparator" parent="." unique_id=1290357870]
+layout_mode = 2
+theme_override_styles/separator = SubResource("StyleBoxEmpty_g4v7s")
+
+[node name="PropertiesScroll" type="ScrollContainer" parent="." unique_id=414581354]
+custom_minimum_size = Vector2(0, 300)
+layout_mode = 2
+size_flags_vertical = 3
+
+[node name="Properties" type="VBoxContainer" parent="PropertiesScroll" unique_id=1093568963]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+
+[node name="Resolution" type="HBoxContainer" parent="PropertiesScroll/Properties" unique_id=519083129]
+layout_mode = 2
+
+[node name="PropertyName" type="Label" parent="PropertiesScroll/Properties/Resolution" unique_id=1248671324]
+layout_mode = 2
+size_flags_horizontal = 3
+text = "Resolution"
+
+[node name="XValue" type="SpinBox" parent="PropertiesScroll/Properties/Resolution" unique_id=1964431633]
+layout_mode = 2
+size_flags_horizontal = 3
+max_value = 9999.0
+value = 1920.0
+update_on_text_changed = true
+prefix = "X:"
+suffix = "px"
+
+[node name="YValue" type="SpinBox" parent="PropertiesScroll/Properties/Resolution" unique_id=1194913236]
+layout_mode = 2
+size_flags_horizontal = 3
+max_value = 9999.0
+value = 1080.0
+update_on_text_changed = true
+prefix = "Y:"
+suffix = "px"
+
+[node name="WindowMode" type="HBoxContainer" parent="PropertiesScroll/Properties" unique_id=2059188660]
+layout_mode = 2
+
+[node name="PropertyName" type="Label" parent="PropertiesScroll/Properties/WindowMode" unique_id=785372011]
+layout_mode = 2
+size_flags_horizontal = 3
+text = "Mode"
+
+[node name="Value" type="OptionButton" parent="PropertiesScroll/Properties/WindowMode" unique_id=2035924602]
+layout_mode = 2
+size_flags_horizontal = 3
+selected = 0
+item_count = 5
+popup/item_0/text = "Windowed"
+popup/item_0/id = 0
+popup/item_1/text = "Minimized"
+popup/item_1/id = 1
+popup/item_2/text = "Maximized"
+popup/item_2/id = 2
+popup/item_3/text = "Fullscreen"
+popup/item_3/id = 3
+popup/item_4/text = "Exclusive Fullscreen"
+popup/item_4/id = 4
+
+[node name="Advanced" type="FoldableContainer" parent="PropertiesScroll/Properties" unique_id=635567909]
+layout_mode = 2
+theme_override_styles/title_panel = SubResource("StyleBoxEmpty_5hjcc")
+theme_override_styles/title_hover_panel = SubResource("StyleBoxEmpty_rncsr")
+theme_override_styles/title_collapsed_panel = SubResource("StyleBoxEmpty_hgblj")
+theme_override_styles/title_collapsed_hover_panel = SubResource("StyleBoxEmpty_0qyoq")
+theme_override_styles/focus = SubResource("StyleBoxEmpty_rcbxr")
+theme_override_styles/panel = SubResource("StyleBoxEmpty_th2jv")
+title = "Advanced"
+
+[node name="AdvancedProperties" type="VBoxContainer" parent="PropertiesScroll/Properties/Advanced" unique_id=23928471]
+layout_mode = 2
+
+[node name="HSeparator2" type="HSeparator" parent="PropertiesScroll/Properties/Advanced/AdvancedProperties" unique_id=988840144]
+layout_mode = 2
+theme_override_styles/separator = SubResource("StyleBoxEmpty_g4v7s")
+
+[node name="AddGlobalsAutoload" type="HBoxContainer" parent="PropertiesScroll/Properties/Advanced/AdvancedProperties" unique_id=569085794]
+layout_mode = 2
+
+[node name="PropertyName" type="Label" parent="PropertiesScroll/Properties/Advanced/AdvancedProperties/AddGlobalsAutoload" unique_id=1081966053]
+layout_mode = 2
+size_flags_horizontal = 3
+text = "Add \"Globals\" Autoload"
+
+[node name="Value" type="CheckBox" parent="PropertiesScroll/Properties/Advanced/AdvancedProperties/AddGlobalsAutoload" unique_id=280539282]
+layout_mode = 2
+size_flags_horizontal = 3
+button_pressed = true
+text = "On"
+
+[node name="ConvertTextResourcesToBinary" type="HBoxContainer" parent="PropertiesScroll/Properties/Advanced/AdvancedProperties" unique_id=1995879559]
+layout_mode = 2
+
+[node name="PropertyName" type="Label" parent="PropertiesScroll/Properties/Advanced/AdvancedProperties/ConvertTextResourcesToBinary" unique_id=979888307]
+layout_mode = 2
+size_flags_horizontal = 3
+text = "Convert Text Resources to Binary"
+
+[node name="Value" type="CheckBox" parent="PropertiesScroll/Properties/Advanced/AdvancedProperties/ConvertTextResourcesToBinary" unique_id=10982867]
+layout_mode = 2
+size_flags_horizontal = 3
+text = "On"
+
+[node name="HSeparator3" type="HSeparator" parent="." unique_id=1875193815]
+layout_mode = 2
+theme_override_styles/separator = SubResource("StyleBoxEmpty_g4v7s")
+
+[node name="InitializeProjectSettings" type="HBoxContainer" parent="." unique_id=864009723]
+layout_mode = 2
+alignment = 1
+
+[node name="Button" type="Button" parent="InitializeProjectSettings" unique_id=633449864]
+custom_minimum_size = Vector2(256, 48)
+layout_mode = 2
+text = "Initialize Project Settings"
+
+[node name="HSeparator4" type="HSeparator" parent="." unique_id=1267042375]
+layout_mode = 2
+theme_override_styles/separator = SubResource("StyleBoxEmpty_g4v7s")
+
+[node name="ConfirmTimer" type="Timer" parent="." unique_id=1382850851]
+wait_time = 5.0
+one_shot = true
+ignore_time_scale = true
