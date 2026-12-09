@@ -1,5 +1,5 @@
 # TVF Libs for Godot
-Various Godot nodes and docks I've made for personal use.
+Various Godot nodes and docks I've made for personal use. You're welcome to use them in your project!
 
 **These have not been extensively tested, so create a backup of your project before adding this as an addon!**
 
