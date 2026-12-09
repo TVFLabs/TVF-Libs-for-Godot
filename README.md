@@ -10,5 +10,6 @@ Various Godot nodes and docks I've made for personal use.
 - **SceneTransferButton:** A button that changes the current scene to a PackedScene when pressed.
 - **VisibilityButton:** A button that changes a Node's visibility when pressed.
 
-# Docks:
-- **Quick Setup:** A dock with options for quickly setting up a new project. Includes resolution and window mode settings, the option to disable converting text resources to binary on export, and the option to automatically create a new script at "res://globals.gd" and add it as an autoload singleton.
+## Docks:
+- **Quick Setup:** A dock with options for quickly setting up a new project. Includes resolution and window mode settings, the option to disable converting text resources to binary on export, and the option to automatically create a new script at "res://globals.gd" and add it as an autoload singleton. 
+ - **Note that pressing the "Initialize Project Settings" button will *override* some of your project's settings with the values specified in the dock!** You can close the dock to avoid altering your project's settings, and the rest of the addon will still work fine!
