@@ -1,5 +1,6 @@
 @tool
-## A bar or grid made of icons that change when the meter's value changes.
+## A bar or grid made of icons that change when the meter's [member value]
+## changes.
 class_name PipMeter extends FlowContainer
 
 ## The total number of non-bonus pips.
