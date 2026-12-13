@@ -1,3 +1,4 @@
+@icon("res://addons/tvf_libs/icons/visibility_button.svg")
 ## A button that changes a [Node]'s visibility when pressed.
 class_name VisibilityButton extends Button
 

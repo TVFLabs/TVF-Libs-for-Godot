@@ -1,4 +1,5 @@
 @tool
+@icon("res://addons/tvf_libs/icons/pip_meter.svg")
 ## A bar or grid made of icons that change when the meter's [member value]
 ## changes.
 class_name PipMeter extends FlowContainer

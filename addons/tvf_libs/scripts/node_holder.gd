@@ -1,4 +1,5 @@
 @tool
+@icon("res://addons/tvf_libs/icons/node_holder.svg")
 ## Allows a child [Node2D] to act as if it were a [Control].
 ## 
 ## Any [Node2D]s that are children of a [NodeHolder] have their 

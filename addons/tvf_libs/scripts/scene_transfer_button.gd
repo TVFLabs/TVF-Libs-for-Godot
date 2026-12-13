@@ -1,3 +1,4 @@
+@icon("res://addons/tvf_libs/icons/scene_transfer_button.svg")
 ## A button that changes the current scene to a [PackedScene] when pressed.
 class_name SceneTransferButton extends Button
 
